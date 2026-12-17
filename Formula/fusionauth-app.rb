@@ -1,8 +1,8 @@
 class FusionauthApp < Formula
   desc "FusionAuth App"
   homepage "https://fusionauth.io"
-  url "https://files.fusionauth.io/products/fusionauth/1.70.3/fusionauth-app-1.70.3.zip"
-  sha256 "955479e38bf5c54fbe0272d7d7de2cfdc7dbfd7f6a61bcb2ecd78f067e2eaf9c"
+  url "https://files.fusionauth.io/products/fusionauth/1.71.2/fusionauth-app-1.71.2.zip"
+  sha256 "803e4b083e94361f64b05240819833f78eec6c9cca6e761f2780ee65b6659c9e"
 
   def install
     prefix.install "fusionauth-app"
